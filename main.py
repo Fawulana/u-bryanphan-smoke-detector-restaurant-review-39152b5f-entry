@@ -9,8 +9,8 @@ import os
 # One line, well under the 180-character cap: detector voice up front,
 # a recognisable chair-and-tea-towel kitchen scene, star-rating punchline.
 LINE = (
-    "I'm a smoke detector, not a kitchen timer \u2014 yet he waited for my "
-    "scream, stood on a chair fanning me with a tea towel, then served the "
+    "BEEP: I'm a smoke detector, not his kitchen timer \u2014 he waited for "
+    "my scream, fanned me with a tea towel from a chair, then served the "
     "charcoal chicken anyway. Zero stars."
 )
 assert 1 <= len(LINE) <= 180 and "\n" not in LINE
